@@ -1,0 +1,76 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="Kanal D" group-title="Eğlence",Kanal D
+https://www.youtube.com/KanalD/live
+
+#EXTINF:-1 tvg-name="Show TV" group-title="Eğlence",Show TV
+https://www.youtube.com/ShowTV/live
+
+#EXTINF:-1 tvg-name="ATV" group-title="Eğlence",ATV
+https://www.youtube.com/channel/UCUVZ7T_kwkxDOGFcDlFI-hg/live
+
+#EXTINF:-1 tvg-name="Star TV" group-title="Eğlence",Star TV
+https://www.youtube.com/@startv/live
+
+#EXTINF:-1 tvg-name="TRT 1" group-title="Eğlence",TRT 1
+https://www.youtube.com/@trt1/live
+
+#EXTINF:-1 tvg-name="TRT 2" group-title="Eğlence",TRT 2
+https://www.youtube.com/@trt2/live
+
+#EXTINF:-1 tvg-name="Show Türk" group-title="Eğlence",Show Türk
+https://www.youtube.com/@ShowTurk/live
+
+#EXTINF:-1 tvg-name="TV8" group-title="Eğlence",TV8
+https://www.youtube.com/@tv8/live
+
+#EXTINF:-1 tvg-name="Kanal 7" group-title="Eğlence",Kanal 7
+https://www.youtube.com/@kanal7/live
+
+#EXTINF:-1 tvg-name="Halk TV" group-title="Haber",Halk TV
+https://www.youtube.com/@halktv/live
+
+#EXTINF:-1 tvg-name="TRT Haber" group-title="Haber",TRT Haber
+https://www.youtube.com/user/trthaber/live
+
+#EXTINF:-1 tvg-name="Habertürk" group-title="Haber",Habertürk
+https://www.youtube.com/@haberturktv/live
+
+#EXTINF:-1 tvg-name="CNN Türk" group-title="Haber",CNN Türk
+https://www.youtube.com/cnnturk/live
+
+#EXTINF:-1 tvg-name="NTV" group-title="Haber",NTV
+https://www.youtube.com/@NTV/live
+
+#EXTINF:-1 tvg-name="A Haber" group-title="Haber",A Haber
+https://www.youtube.com/channel/UCKQhfw-lzz0uKnE1fY1PsAA/live
+
+#EXTINF:-1 tvg-name="Bloomberg HT" group-title="Haber",Bloomberg HT
+https://www.youtube.com/@bloomberght/live
+
+#EXTINF:-1 tvg-name="TRT Spor" group-title="Spor",TRT Spor
+https://www.youtube.com/@trtspor1/live
+
+#EXTINF:-1 tvg-name="TRT Spor 2" group-title="Spor",TRT Spor 2
+https://www.youtube.com/@trtspor2/live
+
+#EXTINF:-1 tvg-name="TRT Müzik" group-title="Müzik",TRT Müzik
+https://www.youtube.com/@trtmuzik/live
+
+#EXTINF:-1 tvg-name="Kral TV" group-title="Müzik",Kral TV
+https://www.youtube.com/@kraltv/live
+
+#EXTINF:-1 tvg-name="Kral Pop" group-title="Müzik",Kral Pop
+https://www.youtube.com/@kralpop/live
+
+#EXTINF:-1 tvg-name="TRT Çocuk" group-title="Çocuk",TRT Çocuk
+https://www.youtube.com/@trtcocuk/live
+
+#EXTINF:-1 tvg-name="TRT Belgesel" group-title="Belgesel",TRT Belgesel
+https://www.youtube.com/@trtbelgesel/live
+
+#EXTINF:-1 tvg-name="TRT Avaz" group-title="Diğer",TRT Avaz
+https://www.youtube.com/@trtavaz/live
+
+#EXTINF:-1 tvg-name="TRT World" group-title="Haber",TRT World
+https://www.youtube.com/@trtworld/live
